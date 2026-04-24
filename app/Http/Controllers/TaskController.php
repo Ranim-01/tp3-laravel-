@@ -76,4 +76,8 @@ class TaskController extends Controller
         $task->delete();
         return redirect()->route('tasks.index')->with('success', 'Tâche supprimée !');
     }
+    public function construct(){
+        $this->middleware('auth');
+
+}
 }
