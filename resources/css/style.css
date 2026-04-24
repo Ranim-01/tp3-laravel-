@@ -1,0 +1,32 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f9;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.task-card {
+    transition: 0.2s;
+}
+
+.task-card:hover {
+    transform: translateY(-3px);
+}
+
+.btn {
+    border-radius: 10px !important;
+    font-weight: 500;
+}
+
+.text-decoration-line-through {
+    opacity: 0.6;
+}
